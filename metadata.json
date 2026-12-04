@@ -1,0 +1,6 @@
+{
+  "name": "GTPL Broadband & Cable TV",
+  "description": "GTPL Real Fiber Broadband and Digital Cable TV combo plans, channel packs, included hardware, and 24-hour installation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
